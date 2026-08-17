@@ -1,0 +1,5 @@
+# 이전 사이트 주소 → 새 구성 (링크가 끊기지 않도록 유지)
+/why-now.html      /model.html   301
+/solution.html     /             301
+/references.html   /proof.html   301
+/index.htm         /             301
